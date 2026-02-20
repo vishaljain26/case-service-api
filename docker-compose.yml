@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: case_service_db
+    environment:
+      POSTGRES_USER: case_user
+      POSTGRES_PASSWORD: case_pass  
+      POSTGRES_DB: case_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - case_service_pgdata:/var/lib/postgresql/data
+
+volumes:
+  case_service_pgdata:
