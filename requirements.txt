@@ -3,3 +3,5 @@ uvicorn[standard]==0.30.6
 SQLAlchemy==2.0.36
 psycopg2-binary==2.9.11
 python-dotenv==1.0.1
+celery==5.4.0
+redis==5.0.8
